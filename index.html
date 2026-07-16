@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eef3f8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:420px;
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align:center;
+    color:#2c3e50;
+    margin-bottom:20px;
+}
+
+img{
+    width:150px;
+    height:150px;
+    display:block;
+    margin:auto;
+    border-radius:50%;
+    border:5px solid #3498db;
+    object-fit:cover;
+}
+
+.info{
+    margin-top:20px;
+}
+
+.info p{
+    font-size:18px;
+    margin:10px 0;
+}
+
+.info span{
+    color:#3498db;
+    font-weight:bold;
+}
+
+a{
+    color:#e74c3c;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.inputs{
+    margin-top:25px;
+}
+
+.inputs label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:2px solid #3498db;
+    border-radius:8px;
+    outline:none;
+}
+
+.buttons{
+    margin-top:25px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+}
+
+button{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#3498db;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#2980b9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 id="title">Student Profile</h1>
+
+<img id="photo"
+src="https://scontent-hbe1-1.xx.fbcdn.net/v/t39.30808-1/569110334_122142116102728859_5251828820188138017_n.jpg?stp=dst-jpg_tt6&cstp=mx500x500&ctp=s160x160&_nc_cat=110&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=RDeoT25MwZoQ7kNvwGBeebB&_nc_oc=Adr9PiMozAR_ikCRjRJ8WYkNXUIowpHuN6ZtXjUi_OKfNvgWncJAbEGHi3GeL5gbsfQ&_nc_zt=24&_nc_ht=scontent-hbe1-1.xx&_nc_gid=MPk3HlLaOgksHsToFpS-dw&_nc_ss=7a2a8&oh=00_AQClqBL3G4WAZeYSc8oEHAL-vwsBIebUtecLiNihMwOBQg&oe=6A5E606D">
+
+<div class="info">
+
+<p>Name :
+<span id="studentName">hero coder student</span></p>
+
+<p>Age :
+<span id="age">12</span></p>
+
+<p>Grade :
+<span id="grade">Grade 6</span></p>
+
+<p>Country :
+<span id="country">Egypt</span></p>
+
+<p>
+Website :
+<a id="website"
+href="https://herocoder.online"
+target="_blank">
+Hero Coder
+</a>
+</p>
+
+</div>
+
+<div class="inputs">
+
+<label>New Name</label>
+<input type="text" id="txtName">
+
+<label>Favorite Color</label>
+<input type="text" id="txtColor">
+
+</div>
+
+<div class="buttons">
+
+<button id="btnName">Change Name</button>
+
+<button id="btnColor">Change Color</button>
+
+<button id="btnImage">Change Image</button>
+
+<button id="btnLink">Change Website</button>
+
+<button id="btnFill">Fill Name</button>
+
+<button id="btnClear">Clear Name</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
